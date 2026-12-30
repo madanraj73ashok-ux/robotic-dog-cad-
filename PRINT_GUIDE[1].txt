@@ -1,0 +1,44 @@
+SpotMicro AI Quadruped Robot Dog - Bambu Lab A1 (256x256x256 mm) 3D Print Pack
+================================================================================
+
+Print 1 test leg first (1x shoulder_bracket_left, 1x thigh_link_left, 1x shank_link, 1x tpu_foot)
+and test-fit 1x DS3235SG servo + F625zz bearing + M5x15 screw + M5 insert before printing all 4 legs!
+
+01_Bambu_A1_Body_and_Covers_PETG (Textured PEI Plate, 0.20mm layer, 3-4 walls):
+- 1x_chassis_frame_front_bambu.stl (198x128x75mm) - 45% Gyroid, 4-5 walls, Tree(auto) supports
+- 1x_chassis_frame_rear_bambu.stl  (82x128x75mm)  - 45% Gyroid, 4-5 walls, Tree(auto) supports
+- 1x_top_cover_front_bambu.stl     (171x128x9mm)  - 20% Gyroid, 3 walls, Tree(auto) supports
+- 1x_top_cover_rear_bambu.stl      (115x128x4mm)  - 20% Gyroid, 3 walls, No supports
+- 1x_electronics_tray.stl          (142x118x7mm)  - 20% Gyroid, 3 walls, No supports
+- 1x_front_cover_lcd.stl           (75x128x6mm)   - 20% Gyroid, 3 walls, No supports (3.5" LCD)
+- 1x_rear_cover_estop_xt60.stl     (75x128x5mm)   - 20% Gyroid, 3 walls, No supports
+- 1x_camera_visor_mount.stl        (22x48x30mm)   - 20% Gyroid, 3 walls, Tree(auto) supports
+
+02_Legs_PETG (Textured PEI Plate, 0.20mm layer, 45% Gyroid infill, 4-5 walls):
+- 2x_shoulder_bracket_left.stl  (Front-Left & Rear-Right) - Tree(auto) supports
+- 2x_shoulder_bracket_right.stl (Front-Right & Rear-Left) - Tree(auto) supports
+- 2x_thigh_link_left.stl        (Front-Left & Rear-Left)  - Tree(auto) supports
+- 2x_thigh_link_right.stl       (Front-Right & Rear-Right)- Tree(auto) supports
+- 4x_shank_link.stl             (All 4 legs)              - Minimal/No supports
+
+03_Feet_TPU_95A (External spool ONLY - do NOT use AMS lite!):
+- 4x_tpu_foot.stl - 12% Gyroid infill, 3 walls, max volumetric speed 2.5-3.5 mm3/s
+
+04_SolidWorks_STEP (Reference CAD assemblies & parts for SolidWorks):
+- spotmicro_full_robot_assembly.step (53 solids w/ motors, bearings & electronics)
+- spotmicro_printable_assembly.step  (22 printable parts)
+- Individual .step files + Bambu A1 split .step files
+
+FASTENERS & HEAT-SET INSERTS CHECKLIST:
+- M5x15mm Screws: 8x + M5 Heat-Set Inserts (OD ~7.1mm, L 9.5mm): 8x (Thigh & Knee clevis axles)
+- M4x25mm Screws + M4 Nuts: 4x (Bambu A1 chassis front/rear split gussets)
+- M3x16mm Screws: 32x (Thigh & Shank 25T horn bolts)
+- M3x12mm Screws: 20x (16x Hip servos w/ M3 nuts, 4x Front cover)
+- M3x10mm Screws: 48x (32x Thigh/Knee servos, 10x Top cover, 4x Rear cover, 2x Camera visor)
+- M3x8mm Screws:  28x (16x Shoulder Hip horns, 4x Tray, 4x PDB, 2x BEC, 2x Top cover lap w/ M3 nuts)
+- M3x25mm Screws + M3 Nuts: 4x (TPU Foot cross-pins)
+- M3 Heat-Set Inserts: ~62x (Servos, covers, tray, visor, PDB, BEC) + 22x M3 Nuts (Hip servos, lap, feet)
+- M2.5x10mm Screws: 4x (RPLIDAR A1M8 on Ø46mm BCD)
+- M2.5x12mm Screws + Nuts: 2x (Rear XT60E-M port)
+- M2.5x6-8mm Screws: 14x (4x Pi 5, 4x PCA9685, 4x BNO055, 2x 3.5" LCD clamps) + 14x M2.5 Inserts
+- M2x8mm Screws + M2 Inserts: 4x (Pi Camera Module 3 Wide)
